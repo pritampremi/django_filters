@@ -1,0 +1,18 @@
+{% load usdf %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>user defined filters</title>
+</head>
+<body>
+    <center>
+        <h1 style="color: red;">User Defined Filters</h1>
+
+        <h3>{{data}}</h3>
+        <h3><i>swapcase</i> : {{data | swap}}</h3>
+        <h3><i>remove('i')</i> : {{data | remove:'i'}}</h3>
+    </center>
+</body>
+</html>
